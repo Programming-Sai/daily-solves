@@ -1,7 +1,6 @@
 n, t = map(int, input().split())
 a = list(map(int, input().split()))
 l, r, max_len, window_sum = 0, 0, 0, 0
-
 while r < n:
     window_sum += a[r]
     while window_sum > t:
